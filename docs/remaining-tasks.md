@@ -16,6 +16,7 @@ Repository Context方式への整理後に残す確認事項。
 - `site/science/astrophysics.html`
 - `site/science/cosmic-joucho.html`
 - `site/science/llm-data-tensor.html`
+- `site/science/shtuka.html`
 - `site/time/night/00.html`
 - `site/time/night/01.html`
 - `site/time/night/02.html`
